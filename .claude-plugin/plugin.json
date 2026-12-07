@@ -1,10 +1,10 @@
 {
   "name": "bix-ai",
   "displayName": "Bix AI",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Opere o ERP Bix AI pela conversa: cadastre e consulte produtos e clientes e gere relatórios e painéis compartilháveis, sempre com confirmação antes de gravar.",
   "author": {
-    "name": "BixData",
+    "name": "Bix AI",
     "url": "https://so.bixai.app",
     "email": "suporte@bixdata.com.br"
   },

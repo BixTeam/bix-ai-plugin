@@ -20,5 +20,7 @@
     "bix"
   ],
   "privacyPolicyUrl": "https://so.bixai.app/privacidade",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://so.bixai.app/suporte",
+  "documentationUrl": "https://so.bixai.app/docs"
 }
